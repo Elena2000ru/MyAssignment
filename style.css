@@ -111,7 +111,7 @@ img {
 .main {
     width: 1500px;
     margin: 24px auto 0;
-    padding: 0 20px 60px;
+    padding: 0 60px 20px;
 }
 .main-card {
     display: flex;
@@ -264,6 +264,7 @@ img {
     grid-template-columns: repeat(3, 1fr);
     gap: 40px;
     margin-top: 40px;
+    padding: 60px 20px;
 }
 .project-types .villa1,
 .project-types .villa2,
@@ -292,14 +293,132 @@ img {
     height: 220px;
     object-fit: cover;
 }
-.projects h2 {
+.project-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 32px;
+}
+.project-header h2 {
     font-size: 50px;
+    font-weight: 700;
+    color: var(--black);
     padding-left: 15px;
 }
-.projects .project-subtext {
+.project .project-subtext {
     padding-left: 20px;
 }
 .project-types i {
     color: orangered;
 }
+.project-arrows {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.project-btn {
+    border: none;
+    background: transparent;
+    padding: 0;
+    font-size: 32px;
+    color: var(--heading-color);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: trasnform 0.2s ease, color 0.2s ease;
+}
+.project-btn:hover {
+    color: var(--black);
+    transform: scale(1.06);
+}
 /* third page end */
+/* 4th page start */
+.transfer {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+.transfer h2 {
+    text-align: center;
+    font-size: 45px;
+    max-width: 700px;
+    margin: 0 auto 50px;
+    color: var(--black);
+}
+.transfer-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+.transfer-text h3 {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    padding-top: 30px;
+}
+.transfer-text {
+    padding-left: 40px;
+}
+.transfer-text p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--heading-color);
+    max-width: 480px;
+    margin-bottom: 24px;
+}
+.transfer-button {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 50px;
+}
+.btn-dark,
+.btn-outline {
+    display: inline-block;
+    font-size: 13px;
+    padding: 12px 24px;
+    border-radius: 999px;
+    transition: all 0.25s ease;
+}
+.btn-dark {
+    background-color: var(--black);
+    color: var(--white);
+    border: 1px solid var(--black);
+}
+.btn-dark:hover {
+    background-color: var(--heading-color);
+}
+.btn-outline {
+    background-color: var(--white);
+    color: var(--heading-color);
+    border: 1px solid #E5E5E5;
+}
+.btn-outline:hover {
+    border-color: var(--heading-color);
+}
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, auto); 
+    justify-content: start;
+    gap: 40px;
+}
+.stat1 strong, .stat2 strong , .stat3 strong {
+    display: block;               
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.1;
+}
+.stat1 span, .stat2 span, .stat3 span {
+    font-size: 12px;
+    color: var(--heading-color);
+}
+.transfer-image img {
+    width: 100%;
+    height: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+/* 4th page end */
