@@ -28,6 +28,9 @@ body {
 ul {
     list-style: none;
 }
+a {
+    text-decoration: none;
+}
 img {
     max-width: 100%;
 }
@@ -63,8 +66,7 @@ img {
     margin-right: 36px;
 }
 
-#navbar .nav-pill li a, 
-#navbar .navlink {
+#navbar .nav-pill li a {
     font-size: 14px;
     font-weight: 400;
     color: var(--heading-color);
@@ -109,9 +111,9 @@ img {
 /* navbar end */
 /* main page start */
 .main {
-    width: 1500px;
+    max-width: 1500px;
     margin: 0 auto;
-    padding: 60px 20px;
+    padding: 60px 20px 110px;
 }
 .main-card {
     display: flex;
@@ -190,12 +192,11 @@ img {
     width: 100%;
     display: flex;
     justify-content: flex-end;
+    margin-bottom: -50px;
 }
 .main-image img {
     width: 100%;
-    justify-content: flex;
-    display: flex;
-    
+    display: block;
 }
 /* main page end */
 /* second page started */
@@ -205,11 +206,19 @@ img {
     padding: 60px 20px;
     text-align: center;
 }
+.steps-subtext {
+    display: inline-block;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
 .steps-comments {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 40px;
     margin-top: 40px;
+}
+.steps-comments .step {
+    text-align: left;
 }
 .steps h2 {
     font-size: 50px;
@@ -217,8 +226,8 @@ img {
 }
 .steps-comments .step i {
     font-size: 50px;
-    color: greenyellow;
     margin-bottom: 16px;
+    color: greenyellow;
 }
 .steps-comments .step2 i {
     font-size: 50px;
@@ -235,27 +244,10 @@ img {
     font-weight: 500;
     margin-bottom: 8px;
 }
-.steps-comments .step {
-    text-align: left;
-}
 .steps-comments .step p {
     color: var(--heading-color);
     padding-right: 42px;
     font-size: 16px;
-}
-.steps-comments .step2 {
-    text-align: left;
-}
-.steps-comments .step2 p {
-    color: var(--heading-color);
-    padding-right: 36px;
-}
-.steps-comments .step3 {
-    text-align: left;
-}
-.steps-comments .step3 p {
-    color: var(--heading-color);
-    padding-right: 36px;
 }
 /* second page ended */
 /* third page start */
@@ -426,7 +418,7 @@ img {
 .newsletter {
     width: 1500px;
     margin: 0 auto;
-    padding: 60px 20px;
+    padding: 100px 20px;
 }
 .newsletter-card {
     display: flex;
@@ -436,11 +428,12 @@ img {
     gap: 24px;
     background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 100%);
     border-radius: 16px;
-    padding: 30px 0 0 52px;
+    padding: 0 0 0 52px;
 }
 .newsletter-text {
     width: 46%;
     flex-shrink: 0;
+    padding: 60px 0;
 }
 .newsletter-text h1 {
     font-size: 56px;
@@ -494,4 +487,242 @@ img {
 .newsletter-form button:hover {
     background-color: var(--black);
 }
+.newsletter-image {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    margin: -50px 0;             
+}
+.newsletter-image img {
+    width: 100%;
+    display: block;
+}
 /* newsletter end */
+/* mobile responsive start */
+@media (max-width: 600px) {
+
+    /* ---------- navbar ---------- */
+    #navbar {
+        margin: 12px 12px 0;
+        padding: 8px 8px 8px 18px;
+    }
+    #navbar .brand img {
+        height: 24px;
+    }
+    #navbar .nav-pill,
+    #navbar .nav-link {
+        display: none;                   
+    }
+    #navbar .nav-contact-btn {
+        padding: 10px 18px;
+        font-size: 13px;
+    }
+
+    /* ---------- main (hero) ---------- */
+    .main {
+        padding: 24px 14px 70px;         
+    }
+    .main-card {
+        flex-direction: column;         
+        align-items: center;
+        gap: 24px;
+        padding: 28px 20px 0;
+    }
+    .main-text {
+        width: 100%;                    
+    }
+    .main-text h1 {
+        font-size: 34px;
+    }
+    .main-text p {
+        max-width: 100%;
+        font-size: 14px;
+        margin-bottom: 22px;
+    }
+    .main-form {
+        max-width: 100%;
+    }
+    .main-form button {
+        padding: 12px 20px;
+        font-size: 13px;
+    }
+    .main-image {
+        justify-content: center;
+        margin-bottom: -30px;            
+    }
+
+    /* ---------- steps ---------- */
+    .steps {
+        width: 100%;                      
+        padding: 40px 16px;
+        text-align: center;
+    }
+    .steps h2 {
+        font-size: 30px;
+    }
+    .steps-comments {
+        grid-template-columns: 1fr;    
+        gap: 28px;
+        margin-top: 28px;
+        justify-items: center;
+    }
+    .steps-comments > div {
+        text-align: center;    
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        max-width: 340px;           
+    }
+    .steps-comments .step i,
+    .steps-comments .step2 i,
+    .steps-comments .step3 i {
+        font-size: 40px;
+    }
+    .steps-comments h3 {
+        font-size: 22px;
+    }
+    .steps-comments p,
+    .steps-comments .step p {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+        padding-left: 0;
+        padding-right: 0;
+        font-size: 15px;
+    }
+
+    /* ---------- projects ---------- */
+    .project {
+        padding: 40px 16px;
+    }
+    .project .project-subtext {
+        padding-left: 0;
+    }
+    .project-header {
+        margin-bottom: 20px;
+    }
+    .project-header h2 {
+        font-size: 28px;
+        padding-left: 0;
+    }
+    .project-btn {
+        font-size: 28px;
+    }
+    .project-types {
+        grid-template-columns: 1fr;    
+        gap: 24px;
+        margin-top: 0;
+        padding: 0;
+    }
+    .project-types img {
+        height: 200px;
+    }
+
+    /* ---------- transfer ---------- */
+    .transfer {
+        padding: 40px 16px;
+        text-align: center;
+    }
+    .transfer h2 {
+        font-size: 26px;
+        margin-bottom: 28px;
+    }
+    .transfer-card {
+        grid-template-columns: 1fr;       
+        gap: 28px;
+        justify-items: center;
+    }
+    .transfer-text {
+        padding-left: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .transfer-text h3 {
+        font-size: 24px;
+        padding-top: 0;
+    }
+    .transfer-text p {
+        max-width: 100%;
+    }
+    .transfer-button {
+        margin-bottom: 28px;
+    }
+    .stats {
+        gap: 24px;
+        justify-content: center;
+    }
+    .stat1,
+    .stat2,
+    .stat3 {
+        text-align: center;
+    }
+    .stat1 strong,
+    .stat2 strong,
+    .stat3 strong {
+        font-size: 32px;
+    }
+    .transfer-image {
+        display: flex;
+        justify-content: center;
+    }
+    .transfer-image img {
+        max-height: 300px;
+    }
+
+    /* ---------- newsletter ---------- */
+    .newsletter {
+        width: 100%;                     
+        padding: 50px 14px 80px;         
+    }
+    .newsletter-card {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        padding: 0 20px;
+    }
+    .newsletter-text {
+        width: 100%;
+        padding: 32px 0 0;
+    }
+    .newsletter-text h1,
+    .newsletter-text h2 {
+        font-size: 30px;
+    }
+    .newsletter-text p {
+        max-width: 100%;
+        font-size: 14px;
+        margin-bottom: 22px;
+    }
+    .newsletter-form {
+        max-width: 100%;
+    }
+    .newsletter-form button {
+        padding: 12px 20px;
+        font-size: 13px;
+    }
+    .newsletter-image {
+        justify-content: center;
+        margin: 0 0 -40px;            
+    }
+}
+
+/* ---------- very small phones (up to 380px) ---------- */
+@media (max-width: 380px) {
+    .main-text h1 {
+        font-size: 28px;
+    }
+    .steps h2,
+    .newsletter-text h1,
+    .newsletter-text h2 {
+        font-size: 26px;
+    }
+    .project-header h2 {
+        font-size: 24px;
+    }
+    .transfer h2 {
+        font-size: 22px;
+    }
+}
+
+/* mobile responsive end */
