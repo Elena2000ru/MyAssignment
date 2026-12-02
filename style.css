@@ -198,3 +198,108 @@ img {
     
 }
 /* main page end */
+/* second page started */
+.steps {
+    width: 1500px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+.steps-comments {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-top: 40px;
+}
+.steps h2 {
+    font-size: 50px;
+    color: var(--black);
+}
+.steps-comments .step i {
+    font-size: 50px;
+    color: greenyellow;
+    margin-bottom: 16px;
+}
+.steps-comments .step2 i {
+    font-size: 50px;
+    color: orange;
+    margin-bottom: 16px;
+}
+.steps-comments .step3 i {
+    font-size: 50px;
+    color: rgb(1, 1, 196);
+    margin-bottom: 16px;
+}
+.steps-comments h3 {
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+.steps-comments .step {
+    text-align: left;
+}
+.steps-comments .step p {
+    color: var(--heading-color);
+    padding-right: 42px;
+    font-size: 16px;
+}
+.steps-comments .step2 {
+    text-align: left;
+}
+.steps-comments .step2 p {
+    color: var(--heading-color);
+    padding-right: 36px;
+}
+.steps-comments .step3 {
+    text-align: left;
+}
+.steps-comments .step3 p {
+    color: var(--heading-color);
+    padding-right: 36px;
+}
+/* second page ended */
+/* third page start */
+.project-types {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-top: 40px;
+}
+.project-types .villa1,
+.project-types .villa2,
+.project-types .villa3 {
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    overflow: hidden;
+    border: 1px solid var(--gray-2);
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.project-types h3 {
+    margin:15px auto 15px;
+    padding-left: 15px;
+}
+.project-types p {
+    margin-bottom: 15px;
+    padding-left: 15px;
+}
+.project-types i, .rate {
+    margin-bottom: 15px;
+    padding-left: 15px;
+}
+.project-types img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+.projects h2 {
+    font-size: 50px;
+    padding-left: 15px;
+}
+.projects .project-subtext {
+    padding-left: 20px;
+}
+.project-types i {
+    color: orangered;
+}
+/* third page end */
